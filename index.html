@@ -6,22 +6,32 @@
   <title>Club Caviar - Mines Albi</title>
   <link rel="stylesheet" href="css/style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+  <meta name="description" content="Le club photo et vidéo des Mines d'Albi : galerie des événements, prêt de matériel et membres du club.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Club Caviar - Mines Albi">
+  <meta property="og:description" content="Le club photo et vidéo des Mines d'Albi : galerie des événements, prêt de matériel et membres du club.">
+  <meta property="og:url" content="https://caviar-site.github.io/Caviar/">
+  <meta property="og:image" content="https://caviar-site.github.io/Caviar/images/apercu.jpg">
+  <!-- Ajout à l'écran d'accueil du téléphone -->
+  <link rel="manifest" href="/Caviar/manifest.webmanifest">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-title" content="Caviar">
 </head>
 <body>
 
 <header>
   <div class="logo">
-    <a href="index.html"><img src="images/logo.png" alt="Logo Caviar" /></a>
+    <a href="index.html"><img src="images/logo.jpg" alt="Logo Caviar" /></a>
   </div>
   <nav>
     <ul>
-      <li><a href="#hero">Accueil</a></li>
+      <li><a href="#hero" class="active" aria-current="page">Accueil</a></li>
       <li><a href="#qui-sommes-nous">Qui sommes-nous</a></li>
-      <li><a href="Panthéon.html">Panthéon</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="/Caviar/pantheon.html">Panthéon</a></li>
+      <li><a href="/Caviar/services.html">Services</a></li>
       <li><a href="/Caviar/galerie/galerie.html">Galerie</a></li>
-
     </ul>
   </nav>
 </header>
@@ -29,7 +39,7 @@
 <section id="hero" class="section-hero">
   <div class="hero-background"></div>
   <div class="hero-content">
-    <img src="images/logo.png" alt="Logo Club Caviar" class="hero-logo" />
+    <img src="images/logo.jpg" alt="Logo Club Caviar" class="hero-logo" />
     <h1>Club Caviar</h1>
     <p>Le club photo des Mines Albi</p>
   </div>
@@ -37,6 +47,12 @@
 
 
 <main>
+
+  <!-- Rempli automatiquement à partir de galerie/galerie.html (js/dernier-evenement.js) -->
+  <section class="section section-centered latest-event" id="dernier-evenement" hidden>
+    <h2>Derniers événements</h2>
+    <div class="film"></div>
+  </section>
 
   <section id="qui-sommes-nous" class="section section-centered">
 
@@ -50,32 +66,43 @@
     Des soirées étudiantes aux événements phares tels que le Gala, le Cartel des Mines, ou encore les projets associatifs, le Club Caviar saisit l’essence de chaque instant, avec créativité et professionnalisme.<br><br>
     À travers ses productions, le club met en valeur la richesse de la vie à IMT Mines Albi et laisse une trace visuelle durable des souvenirs partagés par les élèves.
   </p>
+  <div class="name-story">
+    <h3>Pourquoi « Caviar » ?</h3>
+    <p>À l'époque, on répétait souvent au club photo :</p>
+    <blockquote>« Ouais, c'est du caviar, les photos que vous avez prises ! »</blockquote>
+    <p>Et c'est resté.</p>
+  </div>
+  <!-- Chiffres comptés automatiquement dans la galerie -->
+  <div class="stats" hidden>
+    <div><strong id="nombre-albums"></strong> albums</div>
+    <div><strong id="nombre-annees"></strong> années de souvenirs</div>
+  </div>
 </div>
 
 <div class="carousel">
     <div class="carousel-images">
-      <img src="images/c1.jpg" class="active" alt="Club 1" loading="lazy" data-credit="Lucas Vincent" />
-      <img src="images/c2.jpg" alt="Club 2" loading="lazy" data-credit="Lucas Vincent"/>
-      <img src="images/c3.jpg" alt="Club 3" loading="lazy" data-credit="Francisco Pires De Sa"/>
-      <img src="images/c4.jpg" alt="Club 4" loading="lazy" data-credit="Lucas Vincent" />
-      <img src="images/c5.png" alt="Club 5" loading="lazy" data-credit="Francisco Pires De Sa" />
-      <img src="images/c6.jpg" alt="Club 6" loading="lazy" data-credit="Lucas Vincent" />
-      <img src="images/cartel1.jpg" alt="Club 5" loading="lazy" data-credit="Francisco Pires De Sa" />
-      <img src="images/cartel2.jpg" alt="Club 5" loading="lazy" data-credit="Francisco Pires De Sa" />
-      <img src="images/c7.png" alt="Club 7" loading="lazy" data-credit="Francisco Pires De Sa" />
-      <img src="images/c8.png" alt="Club 8" loading="lazy" data-credit="Francisco Pires De Sa" />
-      <img src="images/c9.jpg" alt="Club 9" loading="lazy" data-credit="Lucas Vincent" />
-      <img src="images/c10.jpg" alt="Club 10" loading="lazy" data-credit="Lucas Vincent" />
-      <img src="images/c11.jpg" alt="Club 11" loading="lazy" data-credit="Lucas Vincent" />
-      <img src="images/c12.jpg" alt="Club 12" loading="lazy" data-credit="Lucas Vincent" />
-      <img src="images/c13.jpg" alt="Club 13" loading="lazy" data-credit="Lucas Vincent" />
-      <img src="images/c14.jpg" alt="Club 14" loading="lazy" data-credit="Léon Peltzer" />
-      <img src="images/c15.jpg" alt="Club 15" loading="lazy" data-credit="Léon Peltzer" />
-      <img src="images/c16.jpg" alt="Club 16" loading="lazy" data-credit="Léon Peltzer" />
-      <img src="images/c17.jpg" alt="Club 17" loading="lazy" data-credit="Léon Peltzer" />
-      <img src="images/c18.jpg" alt="Club 18" loading="lazy" data-credit="Francisco Pires De Sa" />
-      <img src="images/c19.jpg" alt="Club 19" loading="lazy" data-credit="Francisco Pires De Sa" />
-      <img src="images/c20.jpg" alt="Club 20" loading="lazy" data-credit="Francisco Pires De Sa" />  
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c1.jpg"><img src="images/c1.jpg" class="active" alt="Club 1" loading="lazy" data-credit="Lucas VINCENT" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c2.jpg"><img src="images/c2.jpg" alt="Club 2" loading="lazy" data-credit="Lucas VINCENT"/></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c3.jpg"><img src="images/c3.jpg" alt="Club 3" loading="lazy" data-credit="Francisco PIRES DE SA"/></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c4.jpg"><img src="images/c4.jpg" alt="Club 4" loading="lazy" data-credit="Lucas VINCENT" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c5.jpg"><img src="images/c5.jpg" alt="Club 5" loading="lazy" data-credit="Francisco PIRES DE SA" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c6.jpg"><img src="images/c6.jpg" alt="Club 6" loading="lazy" data-credit="Lucas VINCENT" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/cartel1.jpg"><img src="images/cartel1.jpg" alt="Club 5" loading="lazy" data-credit="Francisco PIRES DE SA" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/cartel2.jpg"><img src="images/cartel2.jpg" alt="Club 5" loading="lazy" data-credit="Francisco PIRES DE SA" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c7.jpg"><img src="images/c7.jpg" alt="Club 7" loading="lazy" data-credit="Francisco PIRES DE SA" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c8.jpg"><img src="images/c8.jpg" alt="Club 8" loading="lazy" data-credit="Francisco PIRES DE SA" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c9.jpg"><img src="images/c9.jpg" alt="Club 9" loading="lazy" data-credit="Lucas VINCENT" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c10.jpg"><img src="images/c10.jpg" alt="Club 10" loading="lazy" data-credit="Lucas VINCENT" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c11.jpg"><img src="images/c11.jpg" alt="Club 11" loading="lazy" data-credit="Lucas VINCENT" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c12.jpg"><img src="images/c12.jpg" alt="Club 12" loading="lazy" data-credit="Lucas VINCENT" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c13.jpg"><img src="images/c13.jpg" alt="Club 13" loading="lazy" data-credit="Lucas VINCENT" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c14.jpg"><img src="images/c14.jpg" alt="Club 14" loading="lazy" data-credit="Léon PELTZER" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c15.jpg"><img src="images/c15.jpg" alt="Club 15" loading="lazy" data-credit="Léon PELTZER" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c16.jpg"><img src="images/c16.jpg" alt="Club 16" loading="lazy" data-credit="Léon PELTZER" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c17.jpg"><img src="images/c17.jpg" alt="Club 17" loading="lazy" data-credit="Léon PELTZER" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c18.jpg"><img src="images/c18.jpg" alt="Club 18" loading="lazy" data-credit="Francisco PIRES DE SA" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c19.jpg"><img src="images/c19.jpg" alt="Club 19" loading="lazy" data-credit="Francisco PIRES DE SA" /></picture>
+      <picture><source media="(max-width: 768px)" srcset="images/mobile/c20.jpg"><img src="images/c20.jpg" alt="Club 20" loading="lazy" data-credit="Francisco PIRES DE SA" /></picture>
     </div>
 
   <div class="carousel-credit"></div>
@@ -90,48 +117,35 @@
 </section>
 
  
-<section class="section section-centered">
-  <div class="text">
+<section class="section cards">
+  <article class="card">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-6 9 6z"/><path d="M5 12v6M9.7 12v6M14.3 12v6M19 12v6M3 21h18"/></svg>
     <h2>Panthéon</h2>
-    <p>Découvrez les membres passés et présents du Club Caviar, et explorez leurs travaux sur Instagram, leurs portfolios ou autres projets personnels.</p>
-    <a href="Panthéon.html" class="btn-primary">Accéder au Panthéon</a>
-  </div>
+    <p>Les membres passés et présents du Club Caviar : leurs travaux, leurs portfolios, leur Instagram et leurs contacts.</p>
+    <a href="pantheon.html" class="btn-primary">Accéder au Panthéon</a>
+  </article>
+  <article class="card">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="M4 17l5-4 3 2 4-4 5 5"/></svg>
+    <h2>Galerie</h2>
+    <p>Soirées, afterworks, week-ends, Cartel, galas... Tous nos albums photo et vidéo pour revivre les temps forts de l'année.</p>
+    <a href="galerie/galerie.html" class="btn-primary">Voir la galerie</a>
+  </article>
+  <article class="card">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg>
+    <h2>Services</h2>
+    <p>Un tournage, un shooting ou un événement ? Le club prête du matériel photo et vidéo aux élèves de l'école.</p>
+    <a href="services.html" class="btn-primary">Nos services</a>
+  </article>
 </section>
-
-
- 
-  <section class="section section-centered">
-    <div class="text">
-      <h2>Galerie</h2>
-      <p>La galerie du Club Caviar vous donne accès à des centaines de souvenirs capturés lors des événements de l’année : soirées, afterwork , week-ends, cartel, galas...<br> Découvrez nos albums photo et vidéo pour revivre les temps forts de la vie étudiante à Mines Albi.</p>
-      <a href="galerie/galerie.html" class="btn-primary">Voir la galerie</a>
-    </div>
-  </section>
-
- 
-  <section class="section section-centered">
-    <div class="text">
-      <h2>Services</h2>
-      <p>Besoin de matériel pour un tournage, un shooting ou un événement ? Le Club Caviar propose le prêt de matériel photo et vidéo aux élèves de l’école. <br>
-Vous trouverez ici tous les services que nous offrons, ainsi que les démarches simples à suivre pour faire votre demande.</p>
-      <a href="services.html" class="btn-primary">Nos services</a>
-    </div>
-  </section>
-
- 
-  <section class="section section-centered">
-    <div class="text">
-      <h2>Contact</h2>
-      <p>Vous souhaitez collaborer avec le Club Caviar ou simplement en savoir plus ? <br>
-Retrouvez ici les membres de l'équipe avec leurs contacts (Instagram, mail), ainsi que notre compte officiel pour suivre nos projets et nos publications en temps réel.</p>
-      <a href="contact.html" class="btn-primary">Nous contacter</a>
-  </section>
 
 </main>
 
 <footer class="footer">
   <div class="footer-left">
     © Club Caviar - Mines Albi
+  </div>
+  <div class="footer-contact">
+    Une question ou une photo à retirer ? Écris-nous sur <a href="https://www.instagram.com/caviar_emac/" target="_blank" rel="noopener">Instagram</a> ou contacte <a href="pantheon.html">un membre</a>.
   </div>
   <div class="footer-right">
     <a href="https://www.instagram.com/caviar_emac/" target="_blank" aria-label="Instagram">
@@ -142,5 +156,6 @@ Retrouvez ici les membres de l'équipe avec leurs contacts (Instagram, mail), ai
 
 
 <script src="/Caviar/js/script.js"></script>
+<script src="js/dernier-evenement.js"></script>
 </body>
 </html>

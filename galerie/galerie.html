@@ -6,21 +6,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="galerie.css">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../images/favicon.png">
+  <link rel="apple-touch-icon" href="../images/favicon.png">
+  <meta name="description" content="Le club photo et vidéo des Mines d'Albi : galerie des événements, prêt de matériel et membres du club.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Galerie - Club Caviar">
+  <meta property="og:description" content="Le club photo et vidéo des Mines d'Albi : galerie des événements, prêt de matériel et membres du club.">
+  <meta property="og:url" content="https://caviar-site.github.io/Caviar/galerie/galerie.html">
+  <meta property="og:image" content="https://caviar-site.github.io/Caviar/images/apercu.jpg">
+  <!-- Ajout à l'écran d'accueil du téléphone -->
+  <link rel="manifest" href="/Caviar/manifest.webmanifest">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-title" content="Caviar">
 </head>
 <body>
 
 <header>
   <div class="logo">
-    <a href="/Caviar/index.html"><img src="../images/logo.png" alt="Logo Caviar" /></a>
+    <a href="/Caviar/index.html"><img src="../images/logo.jpg" alt="Logo Caviar" /></a>
   </div>
   <nav>
     <ul>
       <li><a href="/Caviar/index.html">Accueil</a></li>
-      <li><a href="/Caviar/Panthéon.html">Panthéon</a></li>
+      <li><a href="/Caviar/index.html#qui-sommes-nous">Qui sommes-nous</a></li>
+      <li><a href="/Caviar/pantheon.html">Panthéon</a></li>
       <li><a href="/Caviar/services.html">Services</a></li>
-      <li><a href="/Caviar/contact.html">Contact</a></li>
-      <li><a href="/Caviar/galerie/galerie.html">Galerie</a></li>
-      
+      <li><a href="/Caviar/galerie/galerie.html" class="active" aria-current="page">Galerie</a></li>
     </ul>
   </nav>
 </header>
@@ -36,6 +47,14 @@
 </nav>
 
 <main>
+  <!-- Recherche : elle lit toute seule les albums ci-dessous (galerie.js) -->
+  <div class="search">
+    <input type="search" id="recherche" placeholder="Rechercher un album (Gala, TTF, WEI...)" aria-label="Rechercher un album" autocomplete="off">
+    <p class="search-count" role="status"></p>
+  </div>
+  <div class="search-results"></div>
+
+  <!-- Nouvel album : ajouter la ligne EN BAS de son année (le site l'affiche en premier) -->
   <!-- Année 2022-2023 -->
   <section class="year-section" data-year="2022-2023">
     <div class="event"><a href="https://photos.app.goo.gl/aRvSy7azCsBmbAso9" target="_blank">Meuh d'aurevoir aux M1</a></div>
@@ -289,7 +308,7 @@
       <div class="event"><a href="https://photos.app.goo.gl/SvT3XRfFUPw8veG86" target="_blank"> AW I2D et Saventuriers</a></div>
       <div class="event"><a href="https://photos.app.goo.gl/Y3nEBTc2JsTe5nrt7" target="_blank"> AW Inter</a></div>    
       <div class="event"><a href="https://photos.app.goo.gl/KVqgY8xVc9t1k963A" target="_blank"> AW Mines et une Nuit</a></div>
-      <div class="event collapsible"> BWEISIL 2025 (Lucas Vincent A.K.A. Ballenmousse) </div>
+      <div class="event collapsible"> BWEISIL 2025 (Lucas VINCENT A.K.A. Ballenmousse) </div>
       <div class="content">
         <div class="event"><a href="https://photos.app.goo.gl/uugaKnj6tLhJUEG27" target="_blank">WEI - Meuh 1</a></div>
         <div class="event"><a href="https://photos.app.goo.gl/JD9wSaBpa764Ctw98" target="_blank">WEI - Aprèm et jeux gonflables</a></div>
@@ -309,7 +328,7 @@
       <div class="event collapsible">Space Bumb'Albi 2025</div>    
     <div class="content">
       <div class="event"><a href="https://photos.app.goo.gl/h6ALqgakC7f2EA1q8" target="_blank">Stand Photos</a></div> 
-      <div class="event"><a href="https://photos.app.goo.gl/sssTmDutFC9Stn9x8" target="_blank">Photos de Point Fixe (Léon Peltzer)</a></div>        
+      <div class="event"><a href="https://photos.app.goo.gl/sssTmDutFC9Stn9x8" target="_blank">Photos de Point Fixe (Léon PELTZER)</a></div>        
 
 
       <div class="event collapsible">Groupes - Les Photos d'Esco</div>
@@ -356,9 +375,9 @@
          
       <div class="event"><a href="https://photos.app.goo.gl/sJpNdBqGrkoq2BaR6" target="_blank">Les Photos d'Esco</a></div>
       <div class="event"><a href="https://photos.app.goo.gl/Di23Gmo1ed7cwpeA7" target="_blank">GALA TOURNANT PHOTOS</a></div>
-      <div class="event"><a href="https://photos.app.goo.gl/JeMkeQcEVnNrfbKc6" target="_blank">POMPOM GALA de Txomin Videgain </a></div>
+      <div class="event"><a href="https://photos.app.goo.gl/JeMkeQcEVnNrfbKc6" target="_blank">POMPOM GALA de Txomin VIDEGAIN </a></div>
       <div class="event"><a href="https://photos.app.goo.gl/gL1dkMCzXiJ8n3hT9" target="_blank">Photos Gala de Camille Bancel</a></div>
-      <div class="event"><a href="https://photos.app.goo.gl/Srwr8Yngm2Up7kri7" target="_blank">Photos Gala de Thomas Dameron</a></div>
+      <div class="event"><a href="https://photos.app.goo.gl/Srwr8Yngm2Up7kri7" target="_blank">Photos Gala de Thomas DAMERON</a></div>
 
     </div>   
 
@@ -618,6 +637,9 @@
 <footer class="footer">
   <div class="footer-left">
     © Club Caviar - Mines Albi
+  </div>
+  <div class="footer-contact">
+    Une question ou une photo à retirer ? Écris-nous sur <a href="https://www.instagram.com/caviar_emac/" target="_blank" rel="noopener">Instagram</a> ou contacte <a href="../pantheon.html">un membre</a>.
   </div>
   <div class="footer-right">
     <a href="https://www.instagram.com/caviar_emac/" target="_blank" aria-label="Instagram">
